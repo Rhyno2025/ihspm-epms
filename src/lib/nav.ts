@@ -1,0 +1,25 @@
+export type NavItem = { label: string; href: string; icon: string; perm?: string; match?: string[]; anyPerm?: string[] };
+
+export const NAV: NavItem[] = [
+  { label: "Dashboard", href: "/dashboard", icon: "dashboard", perm: "dashboard" },
+  { label: "Properties", href: "/properties", icon: "building", perm: "properties" },
+  { label: "Units", href: "/units", icon: "units", perm: "units" },
+  { label: "Tenants", href: "/tenants", icon: "tenants", perm: "tenants" },
+  { label: "Landlords", href: "/landlords", icon: "landlords", perm: "landlords" },
+  { label: "Leasing & Sales", href: "/leases", icon: "leasing", anyPerm: ["leases", "sales", "applications"], match: ["/leases", "/applications", "/listings", "/leads", "/viewings", "/campaigns"] },
+  { label: "Maintenance", href: "/maintenance", icon: "wrench", perm: "maintenance", match: ["/maintenance", "/inspections"] },
+  { label: "Complaints", href: "/complaints", icon: "alert", perm: "complaints" },
+  { label: "Finance", href: "/finance", icon: "finance", perm: "finance", match: ["/finance", "/payments", "/expenses"] },
+  { label: "HR & Employees", href: "/employees", icon: "hr", perm: "hr", match: ["/employees", "/leave", "/attendance", "/reviews", "/trainings", "/disciplinary"] },
+  { label: "Departments", href: "/departments", icon: "hr", perm: "departments" },
+  { label: "Procurement", href: "/suppliers", icon: "procurement", perm: "procurement", match: ["/suppliers", "/purchase-orders"] },
+  { label: "Assets", href: "/assets", icon: "assets", perm: "assets" },
+  { label: "Reports & Analytics", href: "/reports", icon: "reports", perm: "reports" },
+  { label: "Documents", href: "/documents", icon: "documents", perm: "documents" },
+  { label: "Tasks", href: "/tasks", icon: "tasks", perm: "tasks" },
+  { label: "Inspections", href: "/inspections", icon: "tickets", perm: "inspections" },
+  { label: "AI Assistant", href: "/ai", icon: "sparkle", perm: "ai" },
+  { label: "Messages", href: "/messages", icon: "comms", match: ["/messages"] },
+  { label: "Communications", href: "/communications", icon: "comms", perm: "communications", match: ["/communications", "/announcements"] },
+  { label: "Settings", href: "/settings", icon: "settings", match: ["/settings", "/admin", "/profile", "/notifications"] },
+];
